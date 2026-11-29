@@ -29,6 +29,7 @@ const staticRoutes = [
   { path: "/privacy-policy", lastModified: "2026-10-22", changeFrequency: "yearly", priority: 0.3 },
   { path: "/cookie-policy", lastModified: "2026-10-22", changeFrequency: "yearly", priority: 0.3 },
   { path: "/terms-and-conditions", lastModified: "2026-08-12", changeFrequency: "yearly", priority: 0.3 },
+  { path: "/vamiq-upload-guard/privacy", lastModified: "2026-11-29", changeFrequency: "yearly", priority: 0.3 },
 ];
 
 const toDate = (value) => new Date(`${value}T00:00:00.000Z`);
