@@ -28,8 +28,8 @@ const  PrivacyPolicy  = () => {
             when you visit our website (https://scotitech.com) and use our services.
           </p>
           <p className="leading-7">
-            ScotiTech Solutions Limited (company number SC829021, registered office 11 Caldervale Drive,
-            Motherwell ML1 2GB, United Kingdom) is the data controller for personal data collected through
+            ScotiTech Solutions Limited (company number SC829021, registered in Scotland)
+            is the data controller for personal data collected through
             this website. We are registered with the Information Commissioner&apos;s Office under reference
             ZB925464. Our Data Protection Officer is Pardeep Kumar, who can be reached at{" "}
             <a href="mailto:privacy@scotitech.com" className="text-main-dark underline">privacy@scotitech.com</a>.
@@ -279,9 +279,6 @@ const  PrivacyPolicy  = () => {
           </p>
           <p className="leading-7">
             ICO data protection registration: ZB925464
-          </p>
-          <p className="leading-7">
-            11 Caldervale Drive, Motherwell ML1 2GB, United Kingdom
           </p>
 
           <p className="leading-7">

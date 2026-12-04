@@ -26,7 +26,6 @@ const companyFacts = [
   { label: "Legal entity", value: "ScotiTech Solutions Limited" },
   { label: "Registered in", value: "Scotland, United Kingdom" },
   { label: "Company number", value: "SC829021" },
-  { label: "Registered office", value: "11 Caldervale Drive, Motherwell ML1 2GB, UK" },
   { label: "ICO registration", value: "ZB925464" },
   { label: "Data Protection Officer", value: "Pardeep Kumar" },
 ];

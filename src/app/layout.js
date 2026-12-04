@@ -126,14 +126,6 @@ const organizationSchema = {
   address: [
     {
       "@type": "PostalAddress",
-      name: "Registered office",
-      streetAddress: "11 Caldervale Drive",
-      addressLocality: "Motherwell",
-      postalCode: "ML1 2GB",
-      addressCountry: "GB",
-    },
-    {
-      "@type": "PostalAddress",
       name: "Operational office",
       streetAddress: "Maxim 1, 2 Parklands Way, Eurocentral",
       addressLocality: "Motherwell",

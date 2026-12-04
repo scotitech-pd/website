@@ -8,7 +8,6 @@ import {
   CalendarClock,
   Clock,
   Mail,
-  MapPin,
   MessageSquare,
   Send,
   ShieldCheck,
@@ -50,12 +49,6 @@ const contactRoutes = [
     label: "Email",
     value: "info@scotitech.com",
     href: "mailto:info@scotitech.com",
-  },
-  {
-    icon: MapPin,
-    label: "Registered office",
-    value: "11 Caldervale Drive, Motherwell ML1 2GB, United Kingdom",
-    href: "https://www.google.com/maps/search/?api=1&query=11%20Caldervale%20Drive%20Motherwell%20ML1%202GB%20UK",
   },
   {
     icon: Building2,

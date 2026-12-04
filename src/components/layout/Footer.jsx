@@ -113,7 +113,7 @@ export default function Footer() {
             >
               SC829021
             </a>
-            . ICO registration ZB925464. Registered office: 11 Caldervale Drive, Motherwell ML1 2GB, UK.
+            . ICO registration ZB925464.
           </p>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-[12px] text-muted">
             <Link href="/privacy-policy" className="hover:text-strong">Privacy</Link>
