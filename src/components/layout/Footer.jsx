@@ -103,18 +103,21 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-col gap-4 border-t border-hairline py-6 md:flex-row md:items-start md:justify-between">
-          <p className="max-w-2xl text-[12px] leading-5 text-muted">
-            © {new Date().getFullYear()} ScotiTech Solutions Limited. Registered in Scotland, company no.{" "}
-            <a
-              href="https://find-and-update.company-information.service.gov.uk/company/SC829021"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline-offset-2 hover:text-strong hover:underline"
-            >
-              SC829021
-            </a>
-            . ICO registration ZB925464.
-          </p>
+          <div className="max-w-2xl text-[12px] leading-5 text-muted">
+            <p className="font-semibold text-strong">SCOTITECH SOLUTIONS LIMITED</p>
+            <p>
+              Companies House{" "}
+              <a
+                href="https://find-and-update.company-information.service.gov.uk/company/SC829021"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold underline-offset-2 hover:text-strong hover:underline"
+              >
+                SC829021
+              </a>
+              {" · Registered in Scotland"}
+            </p>
+          </div>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-[12px] text-muted">
             <Link href="/privacy-policy" className="hover:text-strong">Privacy</Link>
             <Link href="/cookie-policy" className="hover:text-strong">Cookies</Link>
